@@ -4,11 +4,9 @@ If you have an [XO Laptop](http://wiki.laptop.org), you probably want some reall
 
 # How to install #
 
-Open a terminal on your XO and type in
-```
-[olpc@xo-00-00-00 ~]$ wget http://viricide.googlecode.com/files/viricide-r27.zip
-[olpc@xo-00-00-00 ~]$ unzip -d viricide viricide-r27.zip
-```
+~~Open a terminal on your XO and type in~~  
+~~`[olpc@xo-00-00-00 ~]$ wget http://viricide.googlecode.com/files/viricide-r27.zip`~~  
+~~`[olpc@xo-00-00-00 ~]$ unzip -d viricide viricide-r27.zip`~~
 
 Then, to start the game, it is as simple as running the following commands:
 ```
