@@ -1,10 +1,6 @@
 # Getting the code #
 
-Right now, there isn't a prepackaged solution for downloading, installing, and running this game, as it is alpha quality.
-
-If you have a Subversion client, you can get the latest code by visiting http://code.google.com/p/viricide/source/checkout and following the instructions.
-
-If you don't have a Subversion client but are still familiar with Python or just commandline applications in general, you can still get a relatively recent code snapshot by visiting http://code.google.com/p/viricide/downloads/list
+Right now, there isn't a prepackaged solution for downloading, installing, and running this game, as it is alpha quality, so you'll have to use Git.
 
 It is assumed you have [Python 2.5](http://www.python.org/), but you also need [Pygame](http://www.pygame.org/) and a [JSON library](http://sourceforge.net/projects/json-py/).
 
